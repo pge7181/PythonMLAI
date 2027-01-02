@@ -154,3 +154,21 @@ In python, object-oriented Programming (OOPs) is a programming paradigm that use
 - Encapsulation
 - Inheritance
 
+# NumPy
+
+- **Numerical Python:** an be used to store data of different forms.
+1d, 2d, 3d and so on....
+- Library used for computation and processing of single and multi-dimensional arrays of elements.
+- **Smaller memory consumption** and **better runtime behavior**
+- Installation:
+  - **pip install numpy ->** import numpy as np
+- **Example:**
+  <br>
+  values = [20.1,20.4,12.3,43.5,54.4, 23.5]
+  <br>
+  Convert = np.array(values)
+  <br>
+  print(Convert)
+  <br>
+  print(Convert+20)
+
